@@ -7,6 +7,5 @@ def count_str_numbers(s: str):
     
     return count
 
-
 s = input()
 print(count_str_numbers(s))
