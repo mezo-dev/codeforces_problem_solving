@@ -1,7 +1,7 @@
 
 
 
-def too_long_word(word: str):
+def too_long_word(word: str) -> str:
 
     def is_too_long(word):
         return len(word) > 10
