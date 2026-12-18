@@ -1,12 +1,11 @@
-def print_even_numbers(a: int, b: int) -> None:
-    start, end = min(a, b), max(a, b)
+def exam(n: int) -> int:
 
-    if start % 2 != 0:
-        start += 1
+    if n == 0:
+        return 1
 
-    for n in range(start, end + 1, 2):
-        print(n)
+    cycle = [6, 8, 4, 2]  
+    return cycle[n % 4]
 
 
-a, b = map(int, input().split())
-print_even_numbers(a, b)
+n = int(input())
+print(exam(n))
